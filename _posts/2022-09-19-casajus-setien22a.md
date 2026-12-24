@@ -5,8 +5,7 @@ abstract: Semi-supervised detection of outliers with only positive and unlabeled
   which is among the most frequent forms of the anomaly detection (AD) problem in
   real scenarios, requires for a model to capture the normal behaviour of data from
   a training set exclusively comprised of normal-labelled data, so new unseen data
-  can be afterwards compared to the induced notion of normality to be flagged -or
-  not- as anomalous. In modelling a certain pattern of behaviour, generative models
+  can be afterwards compared to the induced notion of normality to be flagged—or not—as anomalous. In modelling a certain pattern of behaviour, generative models
   such as generative-adversarial networks (GANs) have proved to have great performance.
   Thus, numerous AD algorithms with GANs at its core have been proposed, most of them
   powered by deep neural networks and relying on an autoencoder for the AD task. In
