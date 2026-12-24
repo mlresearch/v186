@@ -34,7 +34,7 @@ cycles: false
 bibtex_author: M{\'e}ndez-Molina, Arqu{\'{\i}}mides and F.Morales, Eduardo and Sucar,
   L. Enrique
 author:
-- given: Arquı́mides
+- given: Arquímides
   family: Méndez-Molina
 - given: Eduardo
   family: F.Morales

@@ -27,7 +27,7 @@ cycles: false
 bibtex_author: Rodr\'{\i}guez-L\'{o}pez, Ver\'{o}nica and Sucar, Luis Enrique
 author:
 - given: Verónica
-  family: Rodrı́guez-López
+  family: Rodríguez-López
 - given: Luis Enrique
   family: Sucar
 date: 2022-09-19
